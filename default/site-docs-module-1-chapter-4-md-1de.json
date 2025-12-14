@@ -1,0 +1,26 @@
+{
+  "id": "module-1/chapter-4",
+  "title": "Chapter 4: Python-ROS Integration with rclpy",
+  "description": "Introduction to rclpy",
+  "source": "@site/docs/module-1/chapter-4.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/chapter-4",
+  "permalink": "/physical-ai-book/docs/module-1/chapter-4",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 3: ROS 2 Architecture",
+    "permalink": "/physical-ai-book/docs/module-1/chapter-3"
+  },
+  "next": {
+    "title": "Chapter 5: URDF Modeling for Humanoids",
+    "permalink": "/physical-ai-book/docs/module-1/chapter-5"
+  }
+}

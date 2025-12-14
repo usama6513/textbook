@@ -1,0 +1,26 @@
+{
+  "id": "module-1/chapter-5",
+  "title": "Chapter 5: URDF Modeling for Humanoids",
+  "description": "What is URDF?",
+  "source": "@site/docs/module-1/chapter-5.md",
+  "sourceDirName": "module-1",
+  "slug": "/module-1/chapter-5",
+  "permalink": "/physical-ai-book/docs/module-1/chapter-5",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Chapter 4: Python-ROS Integration with rclpy",
+    "permalink": "/physical-ai-book/docs/module-1/chapter-4"
+  },
+  "next": {
+    "title": "Chapter 6: Gazebo Simulation Environment",
+    "permalink": "/physical-ai-book/docs/module-2/chapter-6"
+  }
+}

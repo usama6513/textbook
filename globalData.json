@@ -1,0 +1,135 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/physical-ai-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/physical-ai-book/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/physical-ai-book/docs/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chapter-1",
+              "path": "/physical-ai-book/docs/module-1/chapter-1",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chapter-2",
+              "path": "/physical-ai-book/docs/module-1/chapter-2",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chapter-3",
+              "path": "/physical-ai-book/docs/module-1/chapter-3",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chapter-4",
+              "path": "/physical-ai-book/docs/module-1/chapter-4",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1/chapter-5",
+              "path": "/physical-ai-book/docs/module-1/chapter-5",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2/chapter-6",
+              "path": "/physical-ai-book/docs/module-2/chapter-6",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2/chapter-7",
+              "path": "/physical-ai-book/docs/module-2/chapter-7",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2/chapter-8",
+              "path": "/physical-ai-book/docs/module-2/chapter-8",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/chapter-10",
+              "path": "/physical-ai-book/docs/module-3/chapter-10",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/chapter-11",
+              "path": "/physical-ai-book/docs/module-3/chapter-11",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3/chapter-9",
+              "path": "/physical-ai-book/docs/module-3/chapter-9",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/chapter-12",
+              "path": "/physical-ai-book/docs/module-4/chapter-12",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/chapter-13",
+              "path": "/physical-ai-book/docs/module-4/chapter-13",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4/chapter-14",
+              "path": "/physical-ai-book/docs/module-4/chapter-14",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/physical-ai-book/docs/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/physical-ai-book/docs/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/physical-ai-book/docs/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/physical-ai-book/docs/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/physical-ai-book/docs/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/physical-ai-book/docs/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/physical-ai-book/docs/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/physical-ai-book/docs/tutorial-extras/translate-your-site"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/physical-ai-book/docs/",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}
